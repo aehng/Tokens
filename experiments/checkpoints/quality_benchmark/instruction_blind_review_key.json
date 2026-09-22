@@ -1,0 +1,122 @@
+{
+  "alpaca_1992": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "original_phi",
+    "Model_C": "predictive_step_150",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_183": {
+    "Model_A": "original_phi",
+    "Model_B": "predictive_step_150",
+    "Model_C": "official_zip2zip",
+    "Model_D": "predictive_step_100"
+  },
+  "alpaca_1337": {
+    "Model_A": "official_zip2zip",
+    "Model_B": "predictive_step_100",
+    "Model_C": "predictive_step_150",
+    "Model_D": "original_phi"
+  },
+  "alpaca_123": {
+    "Model_A": "official_zip2zip",
+    "Model_B": "predictive_step_150",
+    "Model_C": "original_phi",
+    "Model_D": "predictive_step_100"
+  },
+  "alpaca_55": {
+    "Model_A": "predictive_step_150",
+    "Model_B": "predictive_step_100",
+    "Model_C": "official_zip2zip",
+    "Model_D": "original_phi"
+  },
+  "alpaca_1806": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "predictive_step_150",
+    "Model_C": "original_phi",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_1092": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "original_phi",
+    "Model_C": "predictive_step_150",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_414": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "original_phi",
+    "Model_C": "predictive_step_150",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_186": {
+    "Model_A": "official_zip2zip",
+    "Model_B": "original_phi",
+    "Model_C": "predictive_step_100",
+    "Model_D": "predictive_step_150"
+  },
+  "alpaca_1765": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "official_zip2zip",
+    "Model_C": "original_phi",
+    "Model_D": "predictive_step_150"
+  },
+  "alpaca_592": {
+    "Model_A": "original_phi",
+    "Model_B": "official_zip2zip",
+    "Model_C": "predictive_step_100",
+    "Model_D": "predictive_step_150"
+  },
+  "alpaca_1608": {
+    "Model_A": "predictive_step_150",
+    "Model_B": "predictive_step_100",
+    "Model_C": "original_phi",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_315": {
+    "Model_A": "official_zip2zip",
+    "Model_B": "predictive_step_100",
+    "Model_C": "original_phi",
+    "Model_D": "predictive_step_150"
+  },
+  "alpaca_1227": {
+    "Model_A": "predictive_step_150",
+    "Model_B": "original_phi",
+    "Model_C": "predictive_step_100",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_49": {
+    "Model_A": "original_phi",
+    "Model_B": "predictive_step_150",
+    "Model_C": "official_zip2zip",
+    "Model_D": "predictive_step_100"
+  },
+  "alpaca_1089": {
+    "Model_A": "original_phi",
+    "Model_B": "predictive_step_150",
+    "Model_C": "predictive_step_100",
+    "Model_D": "official_zip2zip"
+  },
+  "alpaca_974": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "predictive_step_150",
+    "Model_C": "official_zip2zip",
+    "Model_D": "original_phi"
+  },
+  "alpaca_1430": {
+    "Model_A": "official_zip2zip",
+    "Model_B": "predictive_step_100",
+    "Model_C": "predictive_step_150",
+    "Model_D": "original_phi"
+  },
+  "alpaca_1513": {
+    "Model_A": "predictive_step_100",
+    "Model_B": "original_phi",
+    "Model_C": "official_zip2zip",
+    "Model_D": "predictive_step_150"
+  },
+  "alpaca_1659": {
+    "Model_A": "original_phi",
+    "Model_B": "predictive_step_100",
+    "Model_C": "official_zip2zip",
+    "Model_D": "predictive_step_150"
+  }
+}
