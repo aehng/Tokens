@@ -1,0 +1,82 @@
+{
+  "prompt_id": "alpaca_55",
+  "domain": "instruction",
+  "condition": "predictive_step_100_compressed_prompt_gated_top16",
+  "base_prompt_tokens": 23,
+  "model_prefill_tokens": 11,
+  "prompt_compression_pct": 52.17,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "7f56a69d75ad03cac6435215ce42c198259f70c467341fb3fed9c2fa68d16d73",
+  "decode_steps": 19,
+  "expanded_output_tokens": 23,
+  "tokens_saved": 4,
+  "decode_reduction_pct": 17.39,
+  "wall_time_s": 11.851,
+  "ttft_s": 1.179,
+  "prefill_time_s": 1.179,
+  "decode_time_s": 10.633,
+  "predictor_time_s": 0.0371,
+  "codebook_time_s": 0.0378,
+  "hyper_setup_time_s": 0.0007,
+  "throughput_tok_per_s": 1.94,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 2,
+  "hypertokens_emitted": [
+    {
+      "pos": 3,
+      "id": 32032,
+      "phrase": "a 1",
+      "subtokens": [
+        263,
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 6,
+      "id": 32041,
+      "phrase": "due to the",
+      "subtokens": [
+        2861,
+        304,
+        278
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 3,
+  "codebook_size": 32,
+  "output_text": "The force on a 1 kg mass due to the gravitational force is approximately 9.8 N.",
+  "process_rss_gb": 8.87,
+  "emission_gate_top_n": 16,
+  "emission_gate_stats": {
+    "enabled": true,
+    "top_n": 16,
+    "min_prob": null,
+    "logit_gap": null,
+    "positions_evaluated": 19,
+    "total_candidates_considered": 608,
+    "total_candidates_gated_out": 454,
+    "total_candidates_permitted": 154,
+    "gate_rate_pct": 74.67,
+    "mean_first_token_rank": 0.0
+  },
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 1,
+  "response_length_base_tokens": 23,
+  "response_length_chars": 79,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": false,
+  "mechanical_instruction_pass": true,
+  "mechanical_instruction_failure_reasons": [],
+  "word_count": 16,
+  "char_count": 79,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "5c962013d2c37201cc58b3a37e685c4a9a9eb197a164677a83c1139fd91b3a46",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

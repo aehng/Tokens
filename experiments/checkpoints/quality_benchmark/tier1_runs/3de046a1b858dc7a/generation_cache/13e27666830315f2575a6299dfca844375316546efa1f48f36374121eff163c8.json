@@ -1,0 +1,295 @@
+{
+  "prompt_id": "mbpp_769",
+  "domain": "code",
+  "condition": "predictive_step_100_compressed_prompt_gated_top16",
+  "base_prompt_tokens": 51,
+  "model_prefill_tokens": 50,
+  "prompt_compression_pct": 1.96,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "0eeda78e06a99043ccfe4ea4cc5fc6a90c16c83af3e5506aac8342234ad61e40",
+  "decode_steps": 300,
+  "expanded_output_tokens": 331,
+  "tokens_saved": 31,
+  "decode_reduction_pct": 9.37,
+  "wall_time_s": 223.291,
+  "ttft_s": 2.397,
+  "prefill_time_s": 2.397,
+  "decode_time_s": 220.844,
+  "predictor_time_s": 0.0469,
+  "codebook_time_s": 0.0501,
+  "hyper_setup_time_s": 0.0032,
+  "throughput_tok_per_s": 1.48,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 25,
+  "hypertokens_emitted": [
+    {
+      "pos": 44,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 64,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 91,
+      "id": 32041,
+      "phrase": "2,",
+      "subtokens": [
+        29906,
+        29892
+      ]
+    },
+    {
+      "pos": 92,
+      "id": 32024,
+      "phrase": "3",
+      "subtokens": [
+        29871,
+        29941
+      ]
+    },
+    {
+      "pos": 104,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 129,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 148,
+      "id": 32034,
+      "phrase": ", the",
+      "subtokens": [
+        29892,
+        278
+      ]
+    },
+    {
+      "pos": 151,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 157,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 166,
+      "id": 32034,
+      "phrase": ", the",
+      "subtokens": [
+        29892,
+        278
+      ]
+    },
+    {
+      "pos": 169,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 176,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 179,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 199,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 219,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 244,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 250,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 260,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 266,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 269,
+      "id": 32034,
+      "phrase": ", the",
+      "subtokens": [
+        29892,
+        278
+      ]
+    },
+    {
+      "pos": 276,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 278,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 290,
+      "id": 32034,
+      "phrase": ", the",
+      "subtokens": [
+        29892,
+        278
+      ]
+    },
+    {
+      "pos": 297,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 299,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 44,
+  "codebook_size": 32,
+  "output_text": "\n\n### Input Format\nTwo lists of integers separated by a space.\n\n### Output Format\nThe difference between the two lists separated by a space. If there is no difference, return -1.\n\nThe difference between two lists is defined as the set of elements that are in the first list and not in the second list. For example, if the first list is `[1, 2, 3]` and the second list is `[2, 3, 4]`, the difference is `[1]`.\n\nThe function should return the difference as a list of integers. If there is no difference, the function should return `-1`.\n\nThe function should handle lists of different lengths. If the first list is longer than the second list, the remaining elements in the first list should be included in the difference. If the second list is longer, the remaining elements in the second list should not be included in the difference.\n\nThe function should not modify the input lists. It should create a new list to store the difference.\n\nThe function should be efficient and have a time complexity of O(n), where n is the length of the longer list. This means that the function should iterate over the longer list once and check each element against the other list.\n\nThe function should handle duplicate elements in the input lists. If an element appears multiple times in the first list but only once in the second list, the function should include all occurrences of the element in the difference. If an element appears multiple times in both lists, the function should include only one occurrence of the element in the",
+  "process_rss_gb": 8.99,
+  "emission_gate_top_n": 16,
+  "emission_gate_stats": {
+    "enabled": true,
+    "top_n": 16,
+    "min_prob": null,
+    "logit_gap": null,
+    "positions_evaluated": 300,
+    "total_candidates_considered": 9600,
+    "total_candidates_gated_out": 8013,
+    "total_candidates_permitted": 1587,
+    "gate_rate_pct": 83.47,
+    "mean_first_token_rank": 0.0
+  },
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 9,
+  "response_length_base_tokens": 331,
+  "response_length_chars": 1520,
+  "syntax_valid": false,
+  "syntax_error": "invalid syntax (<unknown>, line 4)",
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": null,
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "clean_code": "\n\n### Input Format\nTwo lists of integers separated by a space.\n\n### Output Format\nThe difference between the two lists separated by a space. If there is no difference, return -1.\n\nThe difference between two lists is defined as the set of elements that are in the first list and not in the second list. For example, if the first list is `[1, 2, 3]` and the second list is `[2, 3, 4]`, the difference is `[1]`.\n\nThe function should return the difference as a list of integers. If there is no difference, the function should return `-1`.\n\nThe function should handle lists of different lengths. If the first list is longer than the second list, the remaining elements in the first list should be included in the difference. If the second list is longer, the remaining elements in the second list should not be included in the difference.\n\nThe function should not modify the input lists. It should create a new list to store the difference.\n\nThe function should be efficient and have a time complexity of O(n), where n is the length of the longer list. This means that the function should iterate over the longer list once and check each element against the other list.\n\nThe function should handle duplicate elements in the input lists. If an element appears multiple times in the first list but only once in the second list, the function should include all occurrences of the element in the difference. If an element appears multiple times in both lists, the function should include only one occurrence of the element in the",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "13e27666830315f2575a6299dfca844375316546efa1f48f36374121eff163c8",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

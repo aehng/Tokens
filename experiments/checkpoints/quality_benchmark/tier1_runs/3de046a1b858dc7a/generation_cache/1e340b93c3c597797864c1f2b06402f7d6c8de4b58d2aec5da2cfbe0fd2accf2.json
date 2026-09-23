@@ -1,0 +1,133 @@
+{
+  "prompt_id": "alpaca_183",
+  "domain": "instruction",
+  "condition": "predictive_step_100_compressed_prompt",
+  "base_prompt_tokens": 23,
+  "model_prefill_tokens": 9,
+  "prompt_compression_pct": 60.87,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "4b73d85e2820ba8dd87baaba9cf2f29bf3c97debf643d26e6b8ae901b125eba5",
+  "decode_steps": 202,
+  "expanded_output_tokens": 212,
+  "tokens_saved": 10,
+  "decode_reduction_pct": 4.72,
+  "wall_time_s": 191.392,
+  "ttft_s": 1.115,
+  "prefill_time_s": 1.115,
+  "decode_time_s": 190.232,
+  "predictor_time_s": 0.045,
+  "codebook_time_s": 0.0455,
+  "hyper_setup_time_s": 0.0004,
+  "throughput_tok_per_s": 1.11,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 9,
+  "hypertokens_emitted": [
+    {
+      "pos": 20,
+      "id": 32017,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 53,
+      "id": 32017,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 59,
+      "id": 32014,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 63,
+      "id": 32014,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 70,
+      "id": 32014,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 84,
+      "id": 32013,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 105,
+      "id": 32011,
+      "phrase": ", and",
+      "subtokens": [
+        29892,
+        322
+      ]
+    },
+    {
+      "pos": 107,
+      "id": 32018,
+      "phrase": ". The",
+      "subtokens": [
+        29889,
+        450
+      ]
+    },
+    {
+      "pos": 138,
+      "id": 32019,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 20,
+  "codebook_size": 32,
+  "output_text": "The Great Wall of China is a historical landmark that has been standing for over 2,000 years. It was built by the Chinese emperors to protect their empire from invaders. The wall stretches for over 13,000 miles and is considered one of the Seven Wonders of the World.\n\nThe construction of the wall began in the 7th century BC and continued until the 17th century AD. It was built using materials such as stone, brick, tamped earth, and wood. The wall was not a continuous structure, but rather a series of walls and fortifications that were connected by watchtowers and beacon towers.\n\nThe wall was used as a defensive structure to protect the Chinese from invasions by nomadic tribes from the north. It also served as a means of controlling trade and taxation along the Silk Road. Today, the wall is a popular tourist attraction and a symbol of Chinese culture and history.",
+  "process_rss_gb": 8.93,
+  "emission_gate_top_n": null,
+  "emission_gate_stats": null,
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 2,
+  "response_length_base_tokens": 212,
+  "response_length_chars": 874,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": false,
+  "mechanical_instruction_pass": true,
+  "mechanical_instruction_failure_reasons": [],
+  "word_count": 153,
+  "char_count": 874,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "1e340b93c3c597797864c1f2b06402f7d6c8de4b58d2aec5da2cfbe0fd2accf2",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

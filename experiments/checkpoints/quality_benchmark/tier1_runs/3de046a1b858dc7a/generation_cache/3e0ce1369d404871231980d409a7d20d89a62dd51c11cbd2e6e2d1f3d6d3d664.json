@@ -1,0 +1,424 @@
+{
+  "prompt_id": "alpaca_1337",
+  "domain": "instruction",
+  "condition": "predictive_step_100_compressed_prompt_gated_top32",
+  "base_prompt_tokens": 24,
+  "model_prefill_tokens": 10,
+  "prompt_compression_pct": 58.33,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "0a58752d353a0f3b45d8bd898df1fb87b95dc8993286c3e2ebc8a6ed5514a52a",
+  "decode_steps": 300,
+  "expanded_output_tokens": 372,
+  "tokens_saved": 72,
+  "decode_reduction_pct": 19.35,
+  "wall_time_s": 310.78,
+  "ttft_s": 1.026,
+  "prefill_time_s": 1.026,
+  "decode_time_s": 309.682,
+  "predictor_time_s": 0.0684,
+  "codebook_time_s": 0.0721,
+  "hyper_setup_time_s": 0.0037,
+  "throughput_tok_per_s": 1.2,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 36,
+  "hypertokens_emitted": [
+    {
+      "pos": 11,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 17,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 29,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 35,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 46,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 52,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 63,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 68,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 81,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 86,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 98,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 103,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 113,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 118,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 129,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 134,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 146,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 151,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 162,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 167,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 177,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 182,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 193,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 198,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 209,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 214,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 225,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 230,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 242,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 247,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 257,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 262,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 273,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 278,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 290,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    },
+    {
+      "pos": 295,
+      "id": 32028,
+      "phrase": "\nInput:",
+      "subtokens": [
+        13,
+        4290,
+        29901
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 11,
+  "codebook_size": 32,
+  "output_text": "Verb\n\nInput: The cat is sleeping.\nInput: Verb or noun?\nInput: Verb\n\nInput: I am reading a book.\nInput: Verb or noun?\nInput: Verb\n\nInput: She is a teacher.\nInput: Verb or noun?\nInput: Noun\n\nInput: He is running.\nInput: Verb or verb?\nInput: Verb\n\nInput: The dog is barking.\nInput: Verb or verb?\nInput: Verb\n\nInput: We are playing soccer.\nInput: Verb or verb?\nInput: Verb\n\nInput: They are singing.\nInput: Verb or verb?\nInput: Verb\n\nInput: It is raining.\nInput: Verb or verb?\nInput: Verb\n\nInput: The sun is shining.\nInput: Verb or verb?\nInput: Verb\n\nInput: She is cooking.\nInput: Verb or verb?\nInput: Verb\n\nInput: He is writing.\nInput: Verb or verb?\nInput: Verb\n\nInput: We are swimming.\nInput: Verb or verb?\nInput: Verb\n\nInput: They are dancing.\nInput: Verb or verb?\nInput: Verb\n\nInput: It is snowing.\nInput: Verb or verb?\nInput: Verb\n\nInput: The wind is blowing.\nInput: Verb or verb?\nInput: Verb\n\nInput: She is painting.\nInput: Verb or verb?\nInput: Verb\n\nInput: He is playing guitar.\nInput: Verb or verb?\nInput: Verb\n\nInput: We are hiking.\nInput: Verb or verb?\nInput: Verb\n\nInput",
+  "process_rss_gb": 8.89,
+  "emission_gate_top_n": 32,
+  "emission_gate_stats": {
+    "enabled": true,
+    "top_n": 32,
+    "min_prob": null,
+    "logit_gap": null,
+    "positions_evaluated": 300,
+    "total_candidates_considered": 9600,
+    "total_candidates_gated_out": 7680,
+    "total_candidates_permitted": 1920,
+    "gate_rate_pct": 80.0,
+    "mean_first_token_rank": 0.0
+  },
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 18,
+  "response_length_base_tokens": 372,
+  "response_length_chars": 1076,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": true,
+  "mechanical_instruction_pass": false,
+  "mechanical_instruction_failure_reasons": [
+    "severe_repetition"
+  ],
+  "word_count": 191,
+  "char_count": 1076,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "3e0ce1369d404871231980d409a7d20d89a62dd51c11cbd2e6e2d1f3d6d3d664",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

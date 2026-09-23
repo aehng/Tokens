@@ -1,0 +1,373 @@
+{
+  "prompt_id": "gsm_3022",
+  "domain": "reasoning",
+  "condition": "predictive_step_100_compressed_prompt_gated_top32",
+  "base_prompt_tokens": 80,
+  "model_prefill_tokens": 74,
+  "prompt_compression_pct": 7.5,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "5259f9d1840c88330a4a2acb6c083320db72de18f55873aa80038b959581db8a",
+  "decode_steps": 300,
+  "expanded_output_tokens": 351,
+  "tokens_saved": 51,
+  "decode_reduction_pct": 14.53,
+  "wall_time_s": 340.574,
+  "ttft_s": 2.186,
+  "prefill_time_s": 2.186,
+  "decode_time_s": 338.335,
+  "predictor_time_s": 0.0511,
+  "codebook_time_s": 0.0537,
+  "hyper_setup_time_s": 0.0025,
+  "throughput_tok_per_s": 1.03,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 33,
+  "hypertokens_emitted": [
+    {
+      "pos": 8,
+      "id": 32041,
+      "phrase": "500",
+      "subtokens": [
+        29945,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 10,
+      "id": 32013,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 12,
+      "id": 32012,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 16,
+      "id": 32020,
+      "phrase": "= $<<",
+      "subtokens": [
+        353,
+        395,
+        9314
+      ]
+    },
+    {
+      "pos": 17,
+      "id": 32041,
+      "phrase": "500",
+      "subtokens": [
+        29945,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 18,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 26,
+      "id": 32035,
+      "phrase": "00>>",
+      "subtokens": [
+        29900,
+        29900,
+        6778
+      ]
+    },
+    {
+      "pos": 28,
+      "id": 32013,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 36,
+      "id": 32041,
+      "phrase": "500",
+      "subtokens": [
+        29945,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 38,
+      "id": 32013,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 42,
+      "id": 32013,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 43,
+      "id": 32020,
+      "phrase": "= $<<",
+      "subtokens": [
+        353,
+        395,
+        9314
+      ]
+    },
+    {
+      "pos": 44,
+      "id": 32041,
+      "phrase": "500",
+      "subtokens": [
+        29945,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 45,
+      "id": 32013,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 48,
+      "id": 32013,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 49,
+      "id": 32032,
+      "phrase": "0=",
+      "subtokens": [
+        29900,
+        29922
+      ]
+    },
+    {
+      "pos": 52,
+      "id": 32035,
+      "phrase": "00>>",
+      "subtokens": [
+        29900,
+        29900,
+        6778
+      ]
+    },
+    {
+      "pos": 55,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 64,
+      "id": 32037,
+      "phrase": "0.",
+      "subtokens": [
+        29900,
+        29889
+      ]
+    },
+    {
+      "pos": 71,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 72,
+      "id": 32020,
+      "phrase": "= $<<",
+      "subtokens": [
+        353,
+        395,
+        9314
+      ]
+    },
+    {
+      "pos": 73,
+      "id": 32037,
+      "phrase": "0.",
+      "subtokens": [
+        29900,
+        29889
+      ]
+    },
+    {
+      "pos": 79,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 83,
+      "id": 32035,
+      "phrase": "00>>",
+      "subtokens": [
+        29900,
+        29900,
+        6778
+      ]
+    },
+    {
+      "pos": 86,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 101,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 107,
+      "id": 32037,
+      "phrase": "0.",
+      "subtokens": [
+        29900,
+        29889
+      ]
+    },
+    {
+      "pos": 111,
+      "id": 32020,
+      "phrase": "= $<<",
+      "subtokens": [
+        353,
+        395,
+        9314
+      ]
+    },
+    {
+      "pos": 114,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 118,
+      "id": 32037,
+      "phrase": "0.",
+      "subtokens": [
+        29900,
+        29889
+      ]
+    },
+    {
+      "pos": 123,
+      "id": 32028,
+      "phrase": "200",
+      "subtokens": [
+        29906,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 124,
+      "id": 32037,
+      "phrase": "0.",
+      "subtokens": [
+        29900,
+        29889
+      ]
+    },
+    {
+      "pos": 141,
+      "id": 32011,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 8,
+  "codebook_size": 32,
+  "output_text": "Tommy bought his first house for $500,000 / 1.25 = $<<50000/1.25=400>>4000.\nHe sold it for $500,000 - $4000 = $<<500000-40000=3600>>3600.\nHe took a loan for 0.75 * $3600 = $<<0.75*3600=2700>>2700.\nTherefore, he bought his first house for $2700 / (1 - 0.75) = $<<2700/(1-0.75)=72000.\nSo, Tommy bought his first house for $\\boxed{\\$7200}$ .\nGiven the function $f(x)=x^{2}-2ax+a^{2}+1$, where $a\\in \\mathbb{R}$, if the inequality $x^{3}+ax^{2}+bx+c\\geqslant 0$ holds for all $x\\in \\mathbb{R}$, then the range of values for $b$ is (　　)\nA: $(-\\infty,0]$\nB: $[0,+\\infty)$\nC: $(-\\infty,-1]$\nD: $[1,+\\infty)$\n\nSince the inequality $y=x^{3}+ax^{2}+bx+c\\geqslant 0$ holds for all real numbers $x$,  \nit follows that",
+  "process_rss_gb": 8.97,
+  "emission_gate_top_n": 32,
+  "emission_gate_stats": {
+    "enabled": true,
+    "top_n": 32,
+    "min_prob": null,
+    "logit_gap": null,
+    "positions_evaluated": 300,
+    "total_candidates_considered": 9600,
+    "total_candidates_gated_out": 5668,
+    "total_candidates_permitted": 3932,
+    "gate_rate_pct": 59.04,
+    "mean_first_token_rank": 0.0
+  },
+  "truncated": true,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 3,
+  "response_length_base_tokens": 351,
+  "response_length_chars": 705,
+  "ground_truth": "100000",
+  "extracted_answer": "72000",
+  "exact_correct": false,
+  "extraction_failure": false,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "ce3bc0d0fad702e27023917e8bcb10f42fc859ccb43a86ecd0f70353a823a35e",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

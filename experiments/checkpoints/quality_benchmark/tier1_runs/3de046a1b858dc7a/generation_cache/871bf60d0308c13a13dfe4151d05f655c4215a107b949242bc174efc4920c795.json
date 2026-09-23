@@ -1,0 +1,190 @@
+{
+  "prompt_id": "mbpp_542",
+  "domain": "code",
+  "condition": "predictive_step_100_compressed_prompt_gated_top16",
+  "base_prompt_tokens": 64,
+  "model_prefill_tokens": 63,
+  "prompt_compression_pct": 1.56,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "5b7a08c47a2ac8e75c6734a0e6b5599438cfd1d09838973b061055ac16d9a144",
+  "decode_steps": 223,
+  "expanded_output_tokens": 245,
+  "tokens_saved": 22,
+  "decode_reduction_pct": 8.98,
+  "wall_time_s": 262.189,
+  "ttft_s": 3.535,
+  "prefill_time_s": 3.535,
+  "decode_time_s": 258.566,
+  "predictor_time_s": 0.0815,
+  "codebook_time_s": 0.0882,
+  "hyper_setup_time_s": 0.0067,
+  "throughput_tok_per_s": 0.93,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 13,
+  "hypertokens_emitted": [
+    {
+      "pos": 34,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 56,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 67,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 73,
+      "id": 32031,
+      "phrase": "to the",
+      "subtokens": [
+        304,
+        278
+      ]
+    },
+    {
+      "pos": 87,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 107,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 122,
+      "id": 32019,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 130,
+      "id": 32012,
+      "phrase": ", and",
+      "subtokens": [
+        29892,
+        322
+      ]
+    },
+    {
+      "pos": 134,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 152,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 169,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 189,
+      "id": 32016,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 193,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 34,
+  "codebook_size": 32,
+  "output_text": "\n\n### Input Format\nThe input string will be provided as a single argument to the function. The string may contain spaces, commas, or dots.\n\nThe output should be the modified string with all spaces, commas, and dots replaced by colons.\n\nThe function should return the modified string as the output.\n\nThe function should not print anything to the console. It should only return the modified string as its output.\n\nThe function should handle empty strings and strings with no spaces, commas, or dots correctly.\n\nThe function should be case-sensitive and should not modify any other characters in the string except for spaces, commas, and dots.\n\nThe function should not modify the original string but should create a new string with the modifications.\n\nThe function should not use any external libraries or modules other than the standard Python library.\n\nThe function should be efficient and have a time complexity of O(n), where n is the length of the input string.\n\nThe function should have a space complexity of O(1), as it only creates a new string and does not modify the original string in place.",
+  "process_rss_gb": 8.93,
+  "emission_gate_top_n": 16,
+  "emission_gate_stats": {
+    "enabled": true,
+    "top_n": 16,
+    "min_prob": null,
+    "logit_gap": null,
+    "positions_evaluated": 223,
+    "total_candidates_considered": 7136,
+    "total_candidates_gated_out": 6173,
+    "total_candidates_permitted": 963,
+    "gate_rate_pct": 86.51,
+    "mean_first_token_rank": 0.0
+  },
+  "truncated": false,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 8,
+  "response_length_base_tokens": 245,
+  "response_length_chars": 1099,
+  "syntax_valid": false,
+  "syntax_error": "invalid syntax (<unknown>, line 4)",
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": null,
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "clean_code": "\n\n### Input Format\nThe input string will be provided as a single argument to the function. The string may contain spaces, commas, or dots.\n\nThe output should be the modified string with all spaces, commas, and dots replaced by colons.\n\nThe function should return the modified string as the output.\n\nThe function should not print anything to the console. It should only return the modified string as its output.\n\nThe function should handle empty strings and strings with no spaces, commas, or dots correctly.\n\nThe function should be case-sensitive and should not modify any other characters in the string except for spaces, commas, and dots.\n\nThe function should not modify the original string but should create a new string with the modifications.\n\nThe function should not use any external libraries or modules other than the standard Python library.\n\nThe function should be efficient and have a time complexity of O(n), where n is the length of the input string.\n\nThe function should have a space complexity of O(1), as it only creates a new string and does not modify the original string in place.",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "871bf60d0308c13a13dfe4151d05f655c4215a107b949242bc174efc4920c795",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}
