@@ -1,0 +1,167 @@
+{
+  "prompt_id": "alpaca_55",
+  "domain": "instruction",
+  "condition": "predictive_step_100",
+  "base_prompt_tokens": 23,
+  "model_prefill_tokens": 23,
+  "prompt_compression_pct": 0.0,
+  "prompt_representation": "raw",
+  "codebook_sha256": "7f56a69d75ad03cac6435215ce42c198259f70c467341fb3fed9c2fa68d16d73",
+  "decode_steps": 300,
+  "expanded_output_tokens": 314,
+  "tokens_saved": 14,
+  "decode_reduction_pct": 4.46,
+  "wall_time_s": 150.598,
+  "ttft_s": 1.049,
+  "prefill_time_s": 1.049,
+  "decode_time_s": 149.503,
+  "predictor_time_s": 0.0419,
+  "codebook_time_s": 0.0455,
+  "hyper_setup_time_s": 0.0037,
+  "throughput_tok_per_s": 2.09,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 13,
+  "hypertokens_emitted": [
+    {
+      "pos": 48,
+      "id": 32011,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 66,
+      "id": 32011,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 122,
+      "id": 32017,
+      "phrase": "20",
+      "subtokens": [
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 183,
+      "id": 32016,
+      "phrase": "2",
+      "subtokens": [
+        29871,
+        29906
+      ]
+    },
+    {
+      "pos": 196,
+      "id": 32016,
+      "phrase": "2",
+      "subtokens": [
+        29871,
+        29906
+      ]
+    },
+    {
+      "pos": 201,
+      "id": 32017,
+      "phrase": "20",
+      "subtokens": [
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 207,
+      "id": 32027,
+      "phrase": "3",
+      "subtokens": [
+        29871,
+        29941
+      ]
+    },
+    {
+      "pos": 234,
+      "id": 32031,
+      "phrase": "\nAnswer:",
+      "subtokens": [
+        13,
+        22550,
+        29901
+      ]
+    },
+    {
+      "pos": 235,
+      "id": 32016,
+      "phrase": "2",
+      "subtokens": [
+        29871,
+        29906
+      ]
+    },
+    {
+      "pos": 251,
+      "id": 32016,
+      "phrase": "2",
+      "subtokens": [
+        29871,
+        29906
+      ]
+    },
+    {
+      "pos": 280,
+      "id": 32027,
+      "phrase": "3",
+      "subtokens": [
+        29871,
+        29941
+      ]
+    },
+    {
+      "pos": 293,
+      "id": 32027,
+      "phrase": "3",
+      "subtokens": [
+        29871,
+        29941
+      ]
+    },
+    {
+      "pos": 296,
+      "id": 32016,
+      "phrase": "2",
+      "subtokens": [
+        29871,
+        29906
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 48,
+  "codebook_size": 32,
+  "output_text": "9.8 N\nExplanation: The force on a mass due to gravity is given by the equation F = mg, where m is the mass and g is the acceleration due to gravity. In this case, m = 1 kg and g = 9.8 m/s^2, so F = 1 kg * 9.8 m/s^2 = 9.8 N.\n\nProblem 2: A car travels at a constant speed of 60 km/h for 2 hours. How far does it travel?\nAnswer: 120 km\nExplanation: The distance traveled by a car at a constant speed is given by the equation d = vt, where d is the distance, v is the speed, and t is the time. In this case, v = 60 km/h and t = 2 hours, so d = 60 km/h * 2 hours = 120 km.\n\nProblem 3: A train travels at a speed of 80 km/h for 3 hours. How far does it travel?\nAnswer: 240 km\nExplanation: Using the same equation as in problem 2, we can calculate the distance traveled by the train. In this case, v = 80 km/h and t = 3 hours, so d = 80 km/h * 3 hours = 240 km",
+  "process_rss_gb": 8.97,
+  "truncated": true,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 3,
+  "response_length_base_tokens": 314,
+  "response_length_chars": 853,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": false,
+  "mechanical_instruction_pass": true,
+  "mechanical_instruction_failure_reasons": [],
+  "word_count": 197,
+  "char_count": 853,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "5bb3ad7a453fd065f7b28b0c9a58b6c6addd56fbd2ba8406a0f7cd97d0976631",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

@@ -1,0 +1,106 @@
+{
+  "prompt_id": "mbpp_542",
+  "domain": "code",
+  "condition": "official_zip2zip",
+  "base_prompt_tokens": 64,
+  "model_prefill_tokens": 61,
+  "prompt_compression_pct": 4.69,
+  "decode_steps": 112,
+  "expanded_output_tokens": 127,
+  "tokens_saved": 15,
+  "decode_reduction_pct": 11.81,
+  "wall_time_s": 44.202,
+  "ttft_s": 19.115,
+  "prefill_time_s": 19.115,
+  "decode_time_s": 25.087,
+  "predictor_time_s": 0.0,
+  "codebook_time_s": 0.0,
+  "hyper_setup_time_s": 0.0,
+  "throughput_tok_per_s": 2.87,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 14,
+  "hypertokens_emitted": [
+    {
+      "pos": 0,
+      "id": 32049
+    },
+    {
+      "pos": 12,
+      "id": 32032
+    },
+    {
+      "pos": 13,
+      "id": 32034
+    },
+    {
+      "pos": 14,
+      "id": 32036
+    },
+    {
+      "pos": 19,
+      "id": 32048
+    },
+    {
+      "pos": 26,
+      "id": 32059
+    },
+    {
+      "pos": 27,
+      "id": 32061
+    },
+    {
+      "pos": 42,
+      "id": 32064
+    },
+    {
+      "pos": 43,
+      "id": 32066
+    },
+    {
+      "pos": 66,
+      "id": 32070
+    },
+    {
+      "pos": 67,
+      "id": 32049
+    },
+    {
+      "pos": 83,
+      "id": 32032
+    },
+    {
+      "pos": 84,
+      "id": 32034
+    },
+    {
+      "pos": 85,
+      "id": 32036
+    }
+  ],
+  "first_hypertoken_pos": 0,
+  "codebook_size": 2048,
+  "output_text": "\n\nThe function should return the modified string with all spaces, commas, or dots replaced by colons.\n\nExample usage of the function:\n```python\ntext = \"Hello, world. How are you?\"\nresult = fill_spaces(text)\nprint(result)  # Output: \"Hello:world:How:are:you?\"\n```\n\nNote: The function should handle cases where the input string contains multiple spaces, commas, or dots between words. The output should only have one colon per word, regardless of the number of spaces or other characters between them.",
+  "process_rss_gb": 8.09,
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 2,
+  "response_length_base_tokens": 127,
+  "response_length_chars": 499,
+  "syntax_valid": true,
+  "syntax_error": null,
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": "Restricted evaluator exit status 1",
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "evaluation_runtime_s": 0.078,
+  "clean_code": "text = \"Hello, world. How are you?\"\nresult = fill_spaces(text)\nprint(result)  # Output: \"Hello:world:How:are:you?\"",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "02f7762e9edf20ee01cf53bacd61c66743e23a1fd0b67338e0ead12fb3965530",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

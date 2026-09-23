@@ -1,0 +1,198 @@
+{
+  "prompt_id": "mbpp_969",
+  "domain": "code",
+  "condition": "official_zip2zip",
+  "base_prompt_tokens": 54,
+  "model_prefill_tokens": 51,
+  "prompt_compression_pct": 5.56,
+  "decode_steps": 117,
+  "expanded_output_tokens": 161,
+  "tokens_saved": 44,
+  "decode_reduction_pct": 27.33,
+  "wall_time_s": 43.708,
+  "ttft_s": 17.27,
+  "prefill_time_s": 17.27,
+  "decode_time_s": 26.438,
+  "predictor_time_s": 0.0,
+  "codebook_time_s": 0.0,
+  "hyper_setup_time_s": 0.0,
+  "throughput_tok_per_s": 3.68,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 37,
+  "hypertokens_emitted": [
+    {
+      "pos": 0,
+      "id": 32036
+    },
+    {
+      "pos": 8,
+      "id": 32027
+    },
+    {
+      "pos": 19,
+      "id": 32027
+    },
+    {
+      "pos": 27,
+      "id": 32036
+    },
+    {
+      "pos": 32,
+      "id": 32020
+    },
+    {
+      "pos": 35,
+      "id": 32048
+    },
+    {
+      "pos": 36,
+      "id": 32056
+    },
+    {
+      "pos": 44,
+      "id": 32102
+    },
+    {
+      "pos": 49,
+      "id": 32102
+    },
+    {
+      "pos": 51,
+      "id": 32102
+    },
+    {
+      "pos": 53,
+      "id": 32107
+    },
+    {
+      "pos": 54,
+      "id": 32101
+    },
+    {
+      "pos": 57,
+      "id": 32102
+    },
+    {
+      "pos": 59,
+      "id": 32107
+    },
+    {
+      "pos": 61,
+      "id": 32102
+    },
+    {
+      "pos": 64,
+      "id": 32122
+    },
+    {
+      "pos": 66,
+      "id": 32107
+    },
+    {
+      "pos": 67,
+      "id": 32115
+    },
+    {
+      "pos": 69,
+      "id": 32104
+    },
+    {
+      "pos": 74,
+      "id": 32036
+    },
+    {
+      "pos": 76,
+      "id": 32052
+    },
+    {
+      "pos": 77,
+      "id": 32054
+    },
+    {
+      "pos": 78,
+      "id": 32097
+    },
+    {
+      "pos": 80,
+      "id": 32036
+    },
+    {
+      "pos": 85,
+      "id": 32115
+    },
+    {
+      "pos": 86,
+      "id": 32104
+    },
+    {
+      "pos": 88,
+      "id": 32106
+    },
+    {
+      "pos": 90,
+      "id": 32115
+    },
+    {
+      "pos": 91,
+      "id": 32117
+    },
+    {
+      "pos": 93,
+      "id": 32119
+    },
+    {
+      "pos": 94,
+      "id": 32148
+    },
+    {
+      "pos": 95,
+      "id": 32122
+    },
+    {
+      "pos": 96,
+      "id": 32129
+    },
+    {
+      "pos": 97,
+      "id": 32131
+    },
+    {
+      "pos": 99,
+      "id": 32060
+    },
+    {
+      "pos": 100,
+      "id": 32036
+    },
+    {
+      "pos": 107,
+      "id": 32027
+    }
+  ],
+  "first_hypertoken_pos": 0,
+  "codebook_size": 2048,
+  "output_text": "\n\nThe function should return a list of tuples, where each tuple contains the elements of the original tuples that share the same initial element.\n\nExample input and output:\n\n```python\ntest_list = [(1, 2, 3), (4, 5, 6), (1, 7, 8), (9, 10, 11), (1, 12, 13)]\n\njoin_tuples(test_list)\n\n# Output: [(1, 2, 3), (1, 7, 8), (1, 12, 13)]\n```\n\nNote: The order of the tuples in the output list does not matter.",
+  "process_rss_gb": 8.09,
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 2,
+  "response_length_base_tokens": 161,
+  "response_length_chars": 397,
+  "syntax_valid": true,
+  "syntax_error": null,
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": "Restricted evaluator exit status 1",
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "evaluation_runtime_s": 0.078,
+  "clean_code": "test_list = [(1, 2, 3), (4, 5, 6), (1, 7, 8), (9, 10, 11), (1, 12, 13)]\n\njoin_tuples(test_list)\n\n# Output: [(1, 2, 3), (1, 7, 8), (1, 12, 13)]",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "ec3936ca6d5117298a649f127877389e54852d4d1a8f1ea2b94041634f9461b1",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

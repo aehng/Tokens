@@ -1,0 +1,86 @@
+{
+  "prompt_id": "alpaca_183",
+  "domain": "instruction",
+  "condition": "predictive_step_100",
+  "base_prompt_tokens": 23,
+  "model_prefill_tokens": 23,
+  "prompt_compression_pct": 0.0,
+  "prompt_representation": "raw",
+  "codebook_sha256": "4b73d85e2820ba8dd87baaba9cf2f29bf3c97debf643d26e6b8ae901b125eba5",
+  "decode_steps": 94,
+  "expanded_output_tokens": 99,
+  "tokens_saved": 5,
+  "decode_reduction_pct": 5.05,
+  "wall_time_s": 49.025,
+  "ttft_s": 1.051,
+  "prefill_time_s": 1.051,
+  "decode_time_s": 47.922,
+  "predictor_time_s": 0.0492,
+  "codebook_time_s": 0.0525,
+  "hyper_setup_time_s": 0.0033,
+  "throughput_tok_per_s": 2.02,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 4,
+  "hypertokens_emitted": [
+    {
+      "pos": 1,
+      "id": 32038,
+      "phrase": "elia Earhart",
+      "subtokens": [
+        18556,
+        5290,
+        26243
+      ]
+    },
+    {
+      "pos": 23,
+      "id": 32013,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 61,
+      "id": 32013,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 81,
+      "id": 32014,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 1,
+  "codebook_size": 32,
+  "output_text": "Amelia Earhart was an American aviator and author who became the first woman to fly solo across the Atlantic Ocean in 1932. She was also the first person to fly solo from Hawaii to the mainland United States. Despite her accomplishments, she mysteriously disappeared over the Pacific Ocean in 1937 while attempting to circumnavigate the globe. Her disappearance remains one of the greatest unsolved mysteries in aviation history.",
+  "process_rss_gb": 8.91,
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 2,
+  "response_length_base_tokens": 99,
+  "response_length_chars": 429,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": false,
+  "mechanical_instruction_pass": true,
+  "mechanical_instruction_failure_reasons": [],
+  "word_count": 68,
+  "char_count": 429,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "cdfcff4631e9774d4de24067d34b0a6b09b1f6873adce4967af2b37333cc33a8",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

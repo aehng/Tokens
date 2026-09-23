@@ -1,0 +1,69 @@
+{
+  "prompt_id": "alpaca_55",
+  "domain": "instruction",
+  "condition": "predictive_step_100_compressed_prompt",
+  "base_prompt_tokens": 23,
+  "model_prefill_tokens": 11,
+  "prompt_compression_pct": 52.17,
+  "prompt_representation": "predictive_compressed",
+  "codebook_sha256": "7f56a69d75ad03cac6435215ce42c198259f70c467341fb3fed9c2fa68d16d73",
+  "decode_steps": 19,
+  "expanded_output_tokens": 23,
+  "tokens_saved": 4,
+  "decode_reduction_pct": 17.39,
+  "wall_time_s": 10.126,
+  "ttft_s": 0.756,
+  "prefill_time_s": 0.756,
+  "decode_time_s": 9.353,
+  "predictor_time_s": 0.0163,
+  "codebook_time_s": 0.0167,
+  "hyper_setup_time_s": 0.0004,
+  "throughput_tok_per_s": 2.27,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 2,
+  "hypertokens_emitted": [
+    {
+      "pos": 3,
+      "id": 32032,
+      "phrase": "a 1",
+      "subtokens": [
+        263,
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 6,
+      "id": 32041,
+      "phrase": "due to the",
+      "subtokens": [
+        2861,
+        304,
+        278
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 3,
+  "codebook_size": 32,
+  "output_text": "The force on a 1 kg mass due to the gravitational force is approximately 9.8 N.",
+  "process_rss_gb": 8.86,
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 1,
+  "response_length_base_tokens": 23,
+  "response_length_chars": 79,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": false,
+  "mechanical_instruction_pass": true,
+  "mechanical_instruction_failure_reasons": [],
+  "word_count": 16,
+  "char_count": 79,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "a8ddeebf312d84a4752177f0b91f08ed9e9cd83f6c266fc4e4f0813fc0b1c12c",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

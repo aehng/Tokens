@@ -1,0 +1,977 @@
+{
+  "prompt_id": "alpaca_1337",
+  "domain": "instruction",
+  "condition": "official_zip2zip",
+  "base_prompt_tokens": 24,
+  "model_prefill_tokens": 24,
+  "prompt_compression_pct": 0.0,
+  "decode_steps": 300,
+  "expanded_output_tokens": 693,
+  "tokens_saved": 393,
+  "decode_reduction_pct": 56.71,
+  "wall_time_s": 77.286,
+  "ttft_s": 16.255,
+  "prefill_time_s": 16.255,
+  "decode_time_s": 61.031,
+  "predictor_time_s": 0.0,
+  "codebook_time_s": 0.0,
+  "hyper_setup_time_s": 0.0,
+  "throughput_tok_per_s": 8.97,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 232,
+  "hypertokens_emitted": [
+    {
+      "pos": 3,
+      "id": 32029
+    },
+    {
+      "pos": 6,
+      "id": 32033
+    },
+    {
+      "pos": 7,
+      "id": 32022
+    },
+    {
+      "pos": 8,
+      "id": 32036
+    },
+    {
+      "pos": 9,
+      "id": 32029
+    },
+    {
+      "pos": 11,
+      "id": 32032
+    },
+    {
+      "pos": 12,
+      "id": 32034
+    },
+    {
+      "pos": 13,
+      "id": 32036
+    },
+    {
+      "pos": 14,
+      "id": 32029
+    },
+    {
+      "pos": 16,
+      "id": 32040
+    },
+    {
+      "pos": 17,
+      "id": 32042
+    },
+    {
+      "pos": 19,
+      "id": 32029
+    },
+    {
+      "pos": 22,
+      "id": 32040
+    },
+    {
+      "pos": 23,
+      "id": 32035
+    },
+    {
+      "pos": 25,
+      "id": 32029
+    },
+    {
+      "pos": 27,
+      "id": 32040
+    },
+    {
+      "pos": 28,
+      "id": 32042
+    },
+    {
+      "pos": 30,
+      "id": 32029
+    },
+    {
+      "pos": 32,
+      "id": 32040
+    },
+    {
+      "pos": 33,
+      "id": 32047
+    },
+    {
+      "pos": 34,
+      "id": 32029
+    },
+    {
+      "pos": 36,
+      "id": 32040
+    },
+    {
+      "pos": 37,
+      "id": 32042
+    },
+    {
+      "pos": 39,
+      "id": 32029
+    },
+    {
+      "pos": 41,
+      "id": 32040
+    },
+    {
+      "pos": 42,
+      "id": 32047
+    },
+    {
+      "pos": 43,
+      "id": 32029
+    },
+    {
+      "pos": 45,
+      "id": 32040
+    },
+    {
+      "pos": 46,
+      "id": 32047
+    },
+    {
+      "pos": 47,
+      "id": 32029
+    },
+    {
+      "pos": 49,
+      "id": 32040
+    },
+    {
+      "pos": 50,
+      "id": 32047
+    },
+    {
+      "pos": 51,
+      "id": 32029
+    },
+    {
+      "pos": 53,
+      "id": 32040
+    },
+    {
+      "pos": 54,
+      "id": 32047
+    },
+    {
+      "pos": 55,
+      "id": 32029
+    },
+    {
+      "pos": 57,
+      "id": 32040
+    },
+    {
+      "pos": 58,
+      "id": 32047
+    },
+    {
+      "pos": 59,
+      "id": 32029
+    },
+    {
+      "pos": 61,
+      "id": 32040
+    },
+    {
+      "pos": 62,
+      "id": 32047
+    },
+    {
+      "pos": 63,
+      "id": 32029
+    },
+    {
+      "pos": 65,
+      "id": 32040
+    },
+    {
+      "pos": 66,
+      "id": 32047
+    },
+    {
+      "pos": 67,
+      "id": 32029
+    },
+    {
+      "pos": 69,
+      "id": 32040
+    },
+    {
+      "pos": 70,
+      "id": 32047
+    },
+    {
+      "pos": 71,
+      "id": 32029
+    },
+    {
+      "pos": 73,
+      "id": 32040
+    },
+    {
+      "pos": 74,
+      "id": 32047
+    },
+    {
+      "pos": 75,
+      "id": 32029
+    },
+    {
+      "pos": 77,
+      "id": 32040
+    },
+    {
+      "pos": 78,
+      "id": 32047
+    },
+    {
+      "pos": 79,
+      "id": 32029
+    },
+    {
+      "pos": 81,
+      "id": 32040
+    },
+    {
+      "pos": 82,
+      "id": 32047
+    },
+    {
+      "pos": 83,
+      "id": 32029
+    },
+    {
+      "pos": 85,
+      "id": 32040
+    },
+    {
+      "pos": 86,
+      "id": 32047
+    },
+    {
+      "pos": 87,
+      "id": 32029
+    },
+    {
+      "pos": 89,
+      "id": 32040
+    },
+    {
+      "pos": 90,
+      "id": 32047
+    },
+    {
+      "pos": 91,
+      "id": 32029
+    },
+    {
+      "pos": 93,
+      "id": 32040
+    },
+    {
+      "pos": 94,
+      "id": 32047
+    },
+    {
+      "pos": 95,
+      "id": 32029
+    },
+    {
+      "pos": 97,
+      "id": 32040
+    },
+    {
+      "pos": 98,
+      "id": 32047
+    },
+    {
+      "pos": 99,
+      "id": 32029
+    },
+    {
+      "pos": 104,
+      "id": 32040
+    },
+    {
+      "pos": 105,
+      "id": 32047
+    },
+    {
+      "pos": 106,
+      "id": 32029
+    },
+    {
+      "pos": 110,
+      "id": 32040
+    },
+    {
+      "pos": 111,
+      "id": 32047
+    },
+    {
+      "pos": 112,
+      "id": 32029
+    },
+    {
+      "pos": 118,
+      "id": 32040
+    },
+    {
+      "pos": 119,
+      "id": 32047
+    },
+    {
+      "pos": 120,
+      "id": 32029
+    },
+    {
+      "pos": 125,
+      "id": 32040
+    },
+    {
+      "pos": 126,
+      "id": 32047
+    },
+    {
+      "pos": 127,
+      "id": 32029
+    },
+    {
+      "pos": 131,
+      "id": 32040
+    },
+    {
+      "pos": 132,
+      "id": 32047
+    },
+    {
+      "pos": 133,
+      "id": 32029
+    },
+    {
+      "pos": 137,
+      "id": 32040
+    },
+    {
+      "pos": 138,
+      "id": 32047
+    },
+    {
+      "pos": 139,
+      "id": 32029
+    },
+    {
+      "pos": 143,
+      "id": 32040
+    },
+    {
+      "pos": 144,
+      "id": 32047
+    },
+    {
+      "pos": 145,
+      "id": 32029
+    },
+    {
+      "pos": 146,
+      "id": 32085
+    },
+    {
+      "pos": 147,
+      "id": 32087
+    },
+    {
+      "pos": 148,
+      "id": 32040
+    },
+    {
+      "pos": 149,
+      "id": 32047
+    },
+    {
+      "pos": 150,
+      "id": 32029
+    },
+    {
+      "pos": 151,
+      "id": 32089
+    },
+    {
+      "pos": 153,
+      "id": 32040
+    },
+    {
+      "pos": 154,
+      "id": 32047
+    },
+    {
+      "pos": 155,
+      "id": 32029
+    },
+    {
+      "pos": 156,
+      "id": 32092
+    },
+    {
+      "pos": 157,
+      "id": 32094
+    },
+    {
+      "pos": 159,
+      "id": 32040
+    },
+    {
+      "pos": 160,
+      "id": 32047
+    },
+    {
+      "pos": 161,
+      "id": 32029
+    },
+    {
+      "pos": 162,
+      "id": 32097
+    },
+    {
+      "pos": 163,
+      "id": 32099
+    },
+    {
+      "pos": 164,
+      "id": 32040
+    },
+    {
+      "pos": 165,
+      "id": 32047
+    },
+    {
+      "pos": 166,
+      "id": 32029
+    },
+    {
+      "pos": 167,
+      "id": 32101
+    },
+    {
+      "pos": 169,
+      "id": 32040
+    },
+    {
+      "pos": 170,
+      "id": 32047
+    },
+    {
+      "pos": 171,
+      "id": 32029
+    },
+    {
+      "pos": 172,
+      "id": 32106
+    },
+    {
+      "pos": 174,
+      "id": 32040
+    },
+    {
+      "pos": 175,
+      "id": 32047
+    },
+    {
+      "pos": 176,
+      "id": 32029
+    },
+    {
+      "pos": 177,
+      "id": 32109
+    },
+    {
+      "pos": 179,
+      "id": 32122
+    },
+    {
+      "pos": 181,
+      "id": 32029
+    },
+    {
+      "pos": 182,
+      "id": 32111
+    },
+    {
+      "pos": 183,
+      "id": 32040
+    },
+    {
+      "pos": 184,
+      "id": 32047
+    },
+    {
+      "pos": 185,
+      "id": 32029
+    },
+    {
+      "pos": 186,
+      "id": 32114
+    },
+    {
+      "pos": 187,
+      "id": 32095
+    },
+    {
+      "pos": 188,
+      "id": 32122
+    },
+    {
+      "pos": 189,
+      "id": 32028
+    },
+    {
+      "pos": 191,
+      "id": 32118
+    },
+    {
+      "pos": 193,
+      "id": 32122
+    },
+    {
+      "pos": 194,
+      "id": 32037
+    },
+    {
+      "pos": 195,
+      "id": 32101
+    },
+    {
+      "pos": 197,
+      "id": 32122
+    },
+    {
+      "pos": 198,
+      "id": 32037
+    },
+    {
+      "pos": 199,
+      "id": 32106
+    },
+    {
+      "pos": 201,
+      "id": 32122
+    },
+    {
+      "pos": 202,
+      "id": 32037
+    },
+    {
+      "pos": 203,
+      "id": 32109
+    },
+    {
+      "pos": 204,
+      "id": 32127
+    },
+    {
+      "pos": 205,
+      "id": 32047
+    },
+    {
+      "pos": 206,
+      "id": 32029
+    },
+    {
+      "pos": 207,
+      "id": 32111
+    },
+    {
+      "pos": 208,
+      "id": 32122
+    },
+    {
+      "pos": 209,
+      "id": 32037
+    },
+    {
+      "pos": 210,
+      "id": 32114
+    },
+    {
+      "pos": 211,
+      "id": 32131
+    },
+    {
+      "pos": 212,
+      "id": 32047
+    },
+    {
+      "pos": 213,
+      "id": 32029
+    },
+    {
+      "pos": 214,
+      "id": 32118
+    },
+    {
+      "pos": 215,
+      "id": 32134
+    },
+    {
+      "pos": 216,
+      "id": 32047
+    },
+    {
+      "pos": 217,
+      "id": 32135
+    },
+    {
+      "pos": 218,
+      "id": 32102
+    },
+    {
+      "pos": 219,
+      "id": 32122
+    },
+    {
+      "pos": 220,
+      "id": 32037
+    },
+    {
+      "pos": 221,
+      "id": 32123
+    },
+    {
+      "pos": 222,
+      "id": 32122
+    },
+    {
+      "pos": 223,
+      "id": 32037
+    },
+    {
+      "pos": 224,
+      "id": 32109
+    },
+    {
+      "pos": 225,
+      "id": 32127
+    },
+    {
+      "pos": 226,
+      "id": 32047
+    },
+    {
+      "pos": 227,
+      "id": 32140
+    },
+    {
+      "pos": 228,
+      "id": 32090
+    },
+    {
+      "pos": 229,
+      "id": 32122
+    },
+    {
+      "pos": 230,
+      "id": 32037
+    },
+    {
+      "pos": 231,
+      "id": 32114
+    },
+    {
+      "pos": 232,
+      "id": 32131
+    },
+    {
+      "pos": 233,
+      "id": 32047
+    },
+    {
+      "pos": 234,
+      "id": 32132
+    },
+    {
+      "pos": 235,
+      "id": 32098
+    },
+    {
+      "pos": 236,
+      "id": 32134
+    },
+    {
+      "pos": 237,
+      "id": 32047
+    },
+    {
+      "pos": 238,
+      "id": 32135
+    },
+    {
+      "pos": 239,
+      "id": 32146
+    },
+    {
+      "pos": 240,
+      "id": 32047
+    },
+    {
+      "pos": 241,
+      "id": 32137
+    },
+    {
+      "pos": 242,
+      "id": 32107
+    },
+    {
+      "pos": 243,
+      "id": 32122
+    },
+    {
+      "pos": 244,
+      "id": 32037
+    },
+    {
+      "pos": 245,
+      "id": 32109
+    },
+    {
+      "pos": 246,
+      "id": 32151
+    },
+    {
+      "pos": 247,
+      "id": 32036
+    },
+    {
+      "pos": 248,
+      "id": 32140
+    },
+    {
+      "pos": 249,
+      "id": 32153
+    },
+    {
+      "pos": 250,
+      "id": 32047
+    },
+    {
+      "pos": 251,
+      "id": 32142
+    },
+    {
+      "pos": 252,
+      "id": 32093
+    },
+    {
+      "pos": 253,
+      "id": 32131
+    },
+    {
+      "pos": 254,
+      "id": 32047
+    },
+    {
+      "pos": 255,
+      "id": 32132
+    },
+    {
+      "pos": 256,
+      "id": 32158
+    },
+    {
+      "pos": 257,
+      "id": 32122
+    },
+    {
+      "pos": 258,
+      "id": 32037
+    },
+    {
+      "pos": 259,
+      "id": 32120
+    },
+    {
+      "pos": 260,
+      "id": 32122
+    },
+    {
+      "pos": 261,
+      "id": 32037
+    },
+    {
+      "pos": 262,
+      "id": 32123
+    },
+    {
+      "pos": 263,
+      "id": 32122
+    },
+    {
+      "pos": 264,
+      "id": 32037
+    },
+    {
+      "pos": 265,
+      "id": 32109
+    },
+    {
+      "pos": 266,
+      "id": 32151
+    },
+    {
+      "pos": 267,
+      "id": 32043
+    },
+    {
+      "pos": 269,
+      "id": 32111
+    },
+    {
+      "pos": 270,
+      "id": 32122
+    },
+    {
+      "pos": 271,
+      "id": 32037
+    },
+    {
+      "pos": 272,
+      "id": 32114
+    },
+    {
+      "pos": 273,
+      "id": 32131
+    },
+    {
+      "pos": 274,
+      "id": 32047
+    },
+    {
+      "pos": 275,
+      "id": 32132
+    },
+    {
+      "pos": 276,
+      "id": 32158
+    },
+    {
+      "pos": 277,
+      "id": 32122
+    },
+    {
+      "pos": 278,
+      "id": 32037
+    },
+    {
+      "pos": 279,
+      "id": 32120
+    },
+    {
+      "pos": 280,
+      "id": 32122
+    },
+    {
+      "pos": 281,
+      "id": 32037
+    },
+    {
+      "pos": 282,
+      "id": 32123
+    },
+    {
+      "pos": 283,
+      "id": 32122
+    },
+    {
+      "pos": 284,
+      "id": 32037
+    },
+    {
+      "pos": 285,
+      "id": 32109
+    },
+    {
+      "pos": 286,
+      "id": 32151
+    },
+    {
+      "pos": 287,
+      "id": 32043
+    },
+    {
+      "pos": 288,
+      "id": 32152
+    },
+    {
+      "pos": 289,
+      "id": 32173
+    },
+    {
+      "pos": 290,
+      "id": 32047
+    },
+    {
+      "pos": 291,
+      "id": 32142
+    },
+    {
+      "pos": 292,
+      "id": 32155
+    },
+    {
+      "pos": 294,
+      "id": 32122
+    },
+    {
+      "pos": 295,
+      "id": 32037
+    },
+    {
+      "pos": 296,
+      "id": 32118
+    },
+    {
+      "pos": 297,
+      "id": 32159
+    },
+    {
+      "pos": 298,
+      "id": 32043
+    },
+    {
+      "pos": 299,
+      "id": 32160
+    }
+  ],
+  "first_hypertoken_pos": 3,
+  "codebook_size": 2048,
+  "output_text": "verb\n\nInput: book\nAnswer: noun\n\nInput: jump\nAnswer: verb\n\nInput: apple\nAnswer: noun\n\nInput: swim\nAnswer: verb\n\nInput: cat\nAnswer: noun\n\nInput: play\nAnswer: verb\n\nInput: dog\nAnswer: noun\n\nInput: eat\nAnswer: verb\n\nInput: sleep\nAnswer: verb\n\nInput: read\nAnswer: verb\n\nInput: write\nAnswer: verb\n\nInput: sing\nAnswer: verb\n\nInput: walk\nAnswer: verb\n\nInput: talk\nAnswer: verb\n\nInput: run\nAnswer: verb\n\nInput: fly\nAnswer: verb\n\nInput: sing\nAnswer: verb\n\nInput: dance\nAnswer: verb\n\nInput: cook\nAnswer: verb\n\nInput: read\nAnswer: verb\n\nInput: write\nAnswer: verb\n\nInput: paint\nAnswer: verb\n\nInput: sing in the rain\nAnswer: verb\n\nInput: play the guitar\nAnswer: verb\n\nInput: dance the salsa\nAnswer: verb\n\nInput: cook a meal\nAnswer: verb\n\nInput: read a book\nAnswer: verb\n\nInput: write a letter\nAnswer: verb\n\nInput: paint a picture\nAnswer: verb\n\nInput: sing in the rain\nAnswer: verb\n\nInput: play the guitar\nAnswer: verb\n\nInput: dance the salsa\nAnswer: verb\n\nInput: cook a meal\nAnswer: verb\n\nInput: read a book\nAnswer: verb\n\nInput: paint a picture\nAnswer: verb\n\nInput: sing in the rain: verb\n\nInput: play the guitar\nAnswer: verb\n\nInput: dance the salsa: verb\n\nInput: cook a meal: verb\n\nInput: read a book: verb\n\nInput: paint a picture: verb\n\nInput: sing in the rain: verb\n\nInput: play the guitar: verb\n\nInput: dance the salsa: verb\n\nInput: cook a meal: verb\n\nInput: read a book: verb\n\nInput: paint a picture: verb\n\nInput: sing in the rain: verb\n\nInput: play the guitar: verb\n\nInput: dance the salsa: verb\n\nInput: cook a meal: verb\n\nInput: read a book: verb\n\nInput: paint a picture: verb\n\nInput: sing in the rain: verb\n\nInput: play the guitar: verb\n\nInput: dance the salsa: verb\n\nInput: cook a meal: verb\n\nInput: read a book: verb\n\nInput: paint a picture: verb\n\nInput: sing in the rain: verb\n\nInput: play the guitar: verb\n\nInput: dance the salsa: verb\n\nInput: cook a meal: verb\n\nInput: read a book: verb\n\nInput: paint a picture: verb\n\nInput: sing in the rain: verb\n\nInput: play the guitar: verb\n\nInput: dance the salsa: verb\n\nInput: cook a meal: verb\n\nInput: read a",
+  "process_rss_gb": 8.17,
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 32,
+  "response_length_base_tokens": 693,
+  "response_length_chars": 2047,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": true,
+  "mechanical_instruction_pass": false,
+  "mechanical_instruction_failure_reasons": [
+    "severe_repetition"
+  ],
+  "word_count": 349,
+  "char_count": 2047,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "676324ff5473976bacbcdb7de0b0e4c0d339fde966be2a6701bf49700ad39011",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

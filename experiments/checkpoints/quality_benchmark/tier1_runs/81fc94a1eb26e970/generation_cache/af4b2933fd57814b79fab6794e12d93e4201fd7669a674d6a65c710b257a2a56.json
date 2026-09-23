@@ -1,0 +1,357 @@
+{
+  "prompt_id": "mbpp_769",
+  "domain": "code",
+  "condition": "predictive_step_100",
+  "base_prompt_tokens": 51,
+  "model_prefill_tokens": 51,
+  "prompt_compression_pct": 0.0,
+  "prompt_representation": "raw",
+  "codebook_sha256": "0eeda78e06a99043ccfe4ea4cc5fc6a90c16c83af3e5506aac8342234ad61e40",
+  "decode_steps": 300,
+  "expanded_output_tokens": 342,
+  "tokens_saved": 42,
+  "decode_reduction_pct": 12.28,
+  "wall_time_s": 427.153,
+  "ttft_s": 3.695,
+  "prefill_time_s": 3.695,
+  "decode_time_s": 423.391,
+  "predictor_time_s": 0.0619,
+  "codebook_time_s": 0.0672,
+  "hyper_setup_time_s": 0.0053,
+  "throughput_tok_per_s": 0.8,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 33,
+  "hypertokens_emitted": [
+    {
+      "pos": 44,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 78,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 91,
+      "id": 32031,
+      "phrase": ". The",
+      "subtokens": [
+        29889,
+        450
+      ]
+    },
+    {
+      "pos": 101,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 117,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 124,
+      "id": 32019,
+      "phrase": "1,",
+      "subtokens": [
+        29896,
+        29892
+      ]
+    },
+    {
+      "pos": 129,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 132,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 142,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 148,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 160,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 169,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 173,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 179,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 189,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 195,
+      "id": 32025,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 214,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 228,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 235,
+      "id": 32020,
+      "phrase": "0",
+      "subtokens": [
+        29871,
+        29900
+      ]
+    },
+    {
+      "pos": 237,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 260,
+      "id": 32035,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 261,
+      "id": 32040,
+      "phrase": "5",
+      "subtokens": [
+        29871,
+        29945
+      ]
+    },
+    {
+      "pos": 270,
+      "id": 32022,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 271,
+      "id": 32011,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 273,
+      "id": 32011,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 277,
+      "id": 32011,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 278,
+      "id": 32013,
+      "phrase": "2",
+      "subtokens": [
+        29871,
+        29906
+      ]
+    },
+    {
+      "pos": 279,
+      "id": 32024,
+      "phrase": "3",
+      "subtokens": [
+        29871,
+        29941
+      ]
+    },
+    {
+      "pos": 280,
+      "id": 32035,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 281,
+      "id": 32040,
+      "phrase": "5",
+      "subtokens": [
+        29871,
+        29945
+      ]
+    },
+    {
+      "pos": 287,
+      "id": 32035,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 288,
+      "id": 32040,
+      "phrase": "5",
+      "subtokens": [
+        29871,
+        29945
+      ]
+    },
+    {
+      "pos": 297,
+      "id": 32038,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 44,
+  "codebook_size": 32,
+  "output_text": "\n\n### Input Format\nTwo lists of integers separated by a space.\n\n### Output Format\nThe difference between the two lists separated by a space. If there is no difference, return -1.\n\nThe first line contains an integer T, the number of test cases. Each test case consists of two lines. The first line contains two integers N and M, the size of the two lists. The second line contains N integers separated by spaces. The third line contains M integers separated by spaces.\n\nThe first list contains N integers, the second list contains M integers. The elements of the lists are in the range [1, N+M].\n\nThe first element of the first list is always less than the first element of the second list. The elements of the lists are distinct. It is guaranteed that the first element of the first list is less than the last element of the second list.\n\nThe output should be the difference of the two lists, i.e., the elements of the first list that are not in the second list, separated by spaces. If there is no such element, return -1.\n\nThe output should be printed on a single line, separated by spaces.\n\nThe input is terminated by a single 0.\n\nThe following is an example input/output:\n```\n2\n3 4\n1 2 3 4 5 6\n7 8 9 10 12 13\n1 1 2 3 4 5\n-1\n3 4 5 6\n7 8\n```\n\nThe output should",
+  "process_rss_gb": 8.97,
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 4,
+  "response_length_base_tokens": 342,
+  "response_length_chars": 1262,
+  "syntax_valid": false,
+  "syntax_error": "invalid syntax (<unknown>, line 2)",
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": null,
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "clean_code": "2\n3 4\n1 2 3 4 5 6\n7 8 9 10 12 13\n1 1 2 3 4 5\n-1\n3 4 5 6\n7 8",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "af4b2933fd57814b79fab6794e12d93e4201fd7669a674d6a65c710b257a2a56",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

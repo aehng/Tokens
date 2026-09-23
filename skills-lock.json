@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "grok-delegate": {
+      "source": "amelnagdy/delegate-skills",
+      "sourceType": "github",
+      "skillPath": "skills/grok-delegate/SKILL.md",
+      "computedHash": "57244de3575aebe0bb863ef149c10c0e42ac1da028f7f032fe1f87dc9bb17709"
+    }
+  }
+}

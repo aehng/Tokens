@@ -1,0 +1,197 @@
+{
+  "prompt_id": "mbpp_542",
+  "domain": "code",
+  "condition": "predictive_step_100",
+  "base_prompt_tokens": 64,
+  "model_prefill_tokens": 64,
+  "prompt_compression_pct": 0.0,
+  "prompt_representation": "raw",
+  "codebook_sha256": "5b7a08c47a2ac8e75c6734a0e6b5599438cfd1d09838973b061055ac16d9a144",
+  "decode_steps": 300,
+  "expanded_output_tokens": 326,
+  "tokens_saved": 26,
+  "decode_reduction_pct": 7.98,
+  "wall_time_s": 252.674,
+  "ttft_s": 2.923,
+  "prefill_time_s": 2.923,
+  "decode_time_s": 249.637,
+  "predictor_time_s": 0.1077,
+  "codebook_time_s": 0.1132,
+  "hyper_setup_time_s": 0.0055,
+  "throughput_tok_per_s": 1.29,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 15,
+  "hypertokens_emitted": [
+    {
+      "pos": 34,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 56,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 67,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 73,
+      "id": 32031,
+      "phrase": "to the",
+      "subtokens": [
+        304,
+        278
+      ]
+    },
+    {
+      "pos": 87,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 107,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 122,
+      "id": 32019,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 125,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 143,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 154,
+      "id": 32012,
+      "phrase": ", and",
+      "subtokens": [
+        29892,
+        322
+      ]
+    },
+    {
+      "pos": 172,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 196,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 219,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 247,
+      "id": 32033,
+      "phrase": "\n\nThe",
+      "subtokens": [
+        13,
+        13,
+        1576
+      ]
+    },
+    {
+      "pos": 279,
+      "id": 32012,
+      "phrase": ", and",
+      "subtokens": [
+        29892,
+        322
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 34,
+  "codebook_size": 32,
+  "output_text": "\n\n### Input Format\nThe input string will be provided as a single argument to the function. The string may contain spaces, commas, or dots.\n\nThe output should be the modified string with all spaces, commas, and dots replaced by colons.\n\nThe function should return the modified string as the output.\n\nThe function should not print anything to the console. It should only return the modified string as its output.\n\nThe function should handle empty strings and strings with no spaces, commas, or dots correctly.\n\nThe function should be case-sensitive and should not modify any other characters in the string.\n\nThe function should not modify the original string but should create a new string with the modifications.\n\nThe function should handle strings with multiple spaces, commas, and dots correctly. It should replace all occurrences of each character with a colon.\n\nThe function should not throw any exceptions or errors for invalid input strings. It should handle any valid input string gracefully.\n\nThe function should be efficient and have a reasonable time complexity. It should not use excessive memory or processing power.\n\nThe function should be well-documented and follow good coding practices. It should have clear and descriptive variable names and comments where appropriate.\n\nThe function should be tested with various input strings to ensure that it works correctly in all cases. Test cases should include strings with different combinations of spaces, commas, and dots, as well as edge cases such as empty strings and strings with no spaces or punctu",
+  "process_rss_gb": 8.93,
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 10,
+  "response_length_base_tokens": 326,
+  "response_length_chars": 1563,
+  "syntax_valid": false,
+  "syntax_error": "invalid syntax (<unknown>, line 4)",
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": null,
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "clean_code": "\n\n### Input Format\nThe input string will be provided as a single argument to the function. The string may contain spaces, commas, or dots.\n\nThe output should be the modified string with all spaces, commas, and dots replaced by colons.\n\nThe function should return the modified string as the output.\n\nThe function should not print anything to the console. It should only return the modified string as its output.\n\nThe function should handle empty strings and strings with no spaces, commas, or dots correctly.\n\nThe function should be case-sensitive and should not modify any other characters in the string.\n\nThe function should not modify the original string but should create a new string with the modifications.\n\nThe function should handle strings with multiple spaces, commas, and dots correctly. It should replace all occurrences of each character with a colon.\n\nThe function should not throw any exceptions or errors for invalid input strings. It should handle any valid input string gracefully.\n\nThe function should be efficient and have a reasonable time complexity. It should not use excessive memory or processing power.\n\nThe function should be well-documented and follow good coding practices. It should have clear and descriptive variable names and comments where appropriate.\n\nThe function should be tested with various input strings to ensure that it works correctly in all cases. Test cases should include strings with different combinations of spaces, commas, and dots, as well as edge cases such as empty strings and strings with no spaces or punctu",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "d59581dcd33d5ffa694d9e6c4dafed7384ed9f63a533c83f992f4ce6cf136757",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

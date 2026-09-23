@@ -1,0 +1,83 @@
+{
+  "prompt_id": "alpaca_183",
+  "domain": "instruction",
+  "condition": "official_zip2zip",
+  "base_prompt_tokens": 23,
+  "model_prefill_tokens": 23,
+  "prompt_compression_pct": 0.0,
+  "decode_steps": 79,
+  "expanded_output_tokens": 88,
+  "tokens_saved": 9,
+  "decode_reduction_pct": 10.23,
+  "wall_time_s": 57.779,
+  "ttft_s": 28.9,
+  "prefill_time_s": 28.9,
+  "decode_time_s": 28.879,
+  "predictor_time_s": 0.0,
+  "codebook_time_s": 0.0,
+  "hyper_setup_time_s": 0.0,
+  "throughput_tok_per_s": 1.52,
+  "eos_reached": false,
+  "hit_max_length": false,
+  "hypertokens_count": 9,
+  "hypertokens_emitted": [
+    {
+      "pos": 0,
+      "id": 32027
+    },
+    {
+      "pos": 1,
+      "id": 32029
+    },
+    {
+      "pos": 32,
+      "id": 32046
+    },
+    {
+      "pos": 33,
+      "id": 32048
+    },
+    {
+      "pos": 40,
+      "id": 32056
+    },
+    {
+      "pos": 41,
+      "id": 32058
+    },
+    {
+      "pos": 45,
+      "id": 32029
+    },
+    {
+      "pos": 68,
+      "id": 32057
+    },
+    {
+      "pos": 69,
+      "id": 32059
+    }
+  ],
+  "first_hypertoken_pos": 0,
+  "codebook_size": 2048,
+  "output_text": "Amelia Earhart was an American aviator and author who became the first woman to fly solo across the Atlantic Ocean in 1932. She was also the first woman to fly solo across the Pacific Ocean in 1935. Earhart was a pioneer in aviation and a symbol of women's empowerment. Her disappearance in 1937 remains a mystery to this day.",
+  "process_rss_gb": 8.06,
+  "truncated": false,
+  "severe_repetition_detected": false,
+  "max_trigram_repetitions": 2,
+  "response_length_base_tokens": 88,
+  "response_length_chars": 326,
+  "empty_output": false,
+  "very_short": false,
+  "malformed": false,
+  "mechanical_instruction_failure": false,
+  "mechanical_instruction_pass": true,
+  "mechanical_instruction_failure_reasons": [],
+  "word_count": 59,
+  "char_count": 326,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "4a59f9e8851a7f730247ec4a1b5eb355ad364683d07b97215f85928a1c5674da",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

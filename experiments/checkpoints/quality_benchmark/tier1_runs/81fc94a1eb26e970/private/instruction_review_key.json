@@ -1,0 +1,26 @@
+{
+  "alpaca_1337": {
+    "Answer_A": "original_phi",
+    "Answer_B": "official_zip2zip",
+    "Answer_C": "predictive_step_100_compressed_prompt",
+    "Answer_D": "predictive_step_100"
+  },
+  "alpaca_1992": {
+    "Answer_A": "predictive_step_100",
+    "Answer_B": "predictive_step_100_compressed_prompt",
+    "Answer_C": "official_zip2zip",
+    "Answer_D": "original_phi"
+  },
+  "alpaca_55": {
+    "Answer_A": "official_zip2zip",
+    "Answer_B": "predictive_step_100_compressed_prompt",
+    "Answer_C": "predictive_step_100",
+    "Answer_D": "original_phi"
+  },
+  "alpaca_183": {
+    "Answer_A": "predictive_step_100",
+    "Answer_B": "official_zip2zip",
+    "Answer_C": "original_phi",
+    "Answer_D": "predictive_step_100_compressed_prompt"
+  }
+}

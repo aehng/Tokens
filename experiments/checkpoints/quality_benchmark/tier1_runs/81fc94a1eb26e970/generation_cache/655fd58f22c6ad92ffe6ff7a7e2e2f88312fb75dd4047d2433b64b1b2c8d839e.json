@@ -1,0 +1,384 @@
+{
+  "prompt_id": "mbpp_969",
+  "domain": "code",
+  "condition": "predictive_step_100",
+  "base_prompt_tokens": 54,
+  "model_prefill_tokens": 54,
+  "prompt_compression_pct": 0.0,
+  "prompt_representation": "raw",
+  "codebook_sha256": "e47d92d45ea7bdd0ad81b0759c08d819d902d9390360928f359a7ed12e27a8a1",
+  "decode_steps": 300,
+  "expanded_output_tokens": 345,
+  "tokens_saved": 45,
+  "decode_reduction_pct": 13.04,
+  "wall_time_s": 217.968,
+  "ttft_s": 3.76,
+  "prefill_time_s": 3.76,
+  "decode_time_s": 214.077,
+  "predictor_time_s": 0.1238,
+  "codebook_time_s": 0.1316,
+  "hyper_setup_time_s": 0.0079,
+  "throughput_tok_per_s": 1.58,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 36,
+  "hypertokens_emitted": [
+    {
+      "pos": 49,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 56,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 71,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 80,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 95,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 102,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 113,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 121,
+      "id": 32017,
+      "phrase": "of the",
+      "subtokens": [
+        310,
+        278
+      ]
+    },
+    {
+      "pos": 127,
+      "id": 32018,
+      "phrase": "10",
+      "subtokens": [
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 134,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 143,
+      "id": 32018,
+      "phrase": "10",
+      "subtokens": [
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 151,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 157,
+      "id": 32018,
+      "phrase": "10",
+      "subtokens": [
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 164,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 172,
+      "id": 32027,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 173,
+      "id": 32015,
+      "phrase": "00",
+      "subtokens": [
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 179,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 187,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 196,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 204,
+      "id": 32027,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 205,
+      "id": 32022,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 210,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 218,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 227,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 235,
+      "id": 32027,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 236,
+      "id": 32022,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 241,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 249,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 258,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 266,
+      "id": 32027,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 267,
+      "id": 32022,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    },
+    {
+      "pos": 272,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 280,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 289,
+      "id": 32032,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 297,
+      "id": 32027,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 298,
+      "id": 32022,
+      "phrase": "000",
+      "subtokens": [
+        29900,
+        29900,
+        29900
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 49,
+  "codebook_size": 32,
+  "output_text": "\n\n### Input Format\nThe input is a list of tuples. Each tuple contains two elements. The first element is a string and the second element is an integer. The list can contain any number of tuples. All the strings in the list are unique. The integers in the list are not necessarily unique. The list is not empty. Each tuple in the list has exactly two elements. The elements of the tuple are separated by a space. There are no leading or trailing spaces in the input list. All the strings in the list contain only lowercase letters. All the integers in the list are positive integers. The length of the list does not exceed 1000. All the integers in the list are less than or equal to 10000. All the strings in the list are at most 10 characters long. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000.",
+  "process_rss_gb": 9.0,
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 20,
+  "response_length_base_tokens": 345,
+  "response_length_chars": 1427,
+  "syntax_valid": false,
+  "syntax_error": "invalid syntax (<unknown>, line 4)",
+  "tests_available": 3,
+  "tests_passed": 0,
+  "problem_pass": false,
+  "runtime_error": null,
+  "timeout": false,
+  "memory_limit_exceeded": false,
+  "safety_rejected": false,
+  "clean_code": "\n\n### Input Format\nThe input is a list of tuples. Each tuple contains two elements. The first element is a string and the second element is an integer. The list can contain any number of tuples. All the strings in the list are unique. The integers in the list are not necessarily unique. The list is not empty. Each tuple in the list has exactly two elements. The elements of the tuple are separated by a space. There are no leading or trailing spaces in the input list. All the strings in the list contain only lowercase letters. All the integers in the list are positive integers. The length of the list does not exceed 1000. All the integers in the list are less than or equal to 10000. All the strings in the list are at most 10 characters long. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000. All the strings in the list are unique. All the integers in the list are positive integers. All the integers in the list are less than or equal to 10000.",
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "655fd58f22c6ad92ffe6ff7a7e2e2f88312fb75dd4047d2433b64b1b2c8d839e",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}

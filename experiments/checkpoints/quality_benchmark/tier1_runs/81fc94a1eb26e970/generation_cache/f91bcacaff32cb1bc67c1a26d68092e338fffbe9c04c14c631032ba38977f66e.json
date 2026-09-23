@@ -1,0 +1,367 @@
+{
+  "prompt_id": "gsm_2956",
+  "domain": "reasoning",
+  "condition": "predictive_step_100",
+  "base_prompt_tokens": 47,
+  "model_prefill_tokens": 47,
+  "prompt_compression_pct": 0.0,
+  "prompt_representation": "raw",
+  "codebook_sha256": "65d86d2a60ce0f61458829f85091b3d40fc6704fe41b229b8bcf5334cfc94e38",
+  "decode_steps": 300,
+  "expanded_output_tokens": 342,
+  "tokens_saved": 42,
+  "decode_reduction_pct": 12.28,
+  "wall_time_s": 620.465,
+  "ttft_s": 2.906,
+  "prefill_time_s": 2.906,
+  "decode_time_s": 617.434,
+  "predictor_time_s": 0.1193,
+  "codebook_time_s": 0.1254,
+  "hyper_setup_time_s": 0.0061,
+  "throughput_tok_per_s": 0.55,
+  "eos_reached": false,
+  "hit_max_length": true,
+  "hypertokens_count": 35,
+  "hypertokens_emitted": [
+    {
+      "pos": 6,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 15,
+      "id": 32025,
+      "phrase": "20",
+      "subtokens": [
+        29871,
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 16,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 23,
+      "id": 32025,
+      "phrase": "20",
+      "subtokens": [
+        29871,
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 24,
+      "id": 32022,
+      "phrase": "= <<",
+      "subtokens": [
+        353,
+        3532
+      ]
+    },
+    {
+      "pos": 30,
+      "id": 32038,
+      "phrase": "0=",
+      "subtokens": [
+        29900,
+        29922
+      ]
+    },
+    {
+      "pos": 36,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 43,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 51,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 59,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 63,
+      "id": 32025,
+      "phrase": "20",
+      "subtokens": [
+        29871,
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 64,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 69,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 70,
+      "id": 32022,
+      "phrase": "= <<",
+      "subtokens": [
+        353,
+        3532
+      ]
+    },
+    {
+      "pos": 71,
+      "id": 32018,
+      "phrase": "20",
+      "subtokens": [
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 79,
+      "id": 32040,
+      "phrase": "shots",
+      "subtokens": [
+        528,
+        1862
+      ]
+    },
+    {
+      "pos": 82,
+      "id": 32028,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 122,
+      "id": 32024,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    },
+    {
+      "pos": 145,
+      "id": 32011,
+      "phrase": "1",
+      "subtokens": [
+        29871,
+        29896
+      ]
+    },
+    {
+      "pos": 150,
+      "id": 32039,
+      "phrase": "to the",
+      "subtokens": [
+        304,
+        278
+      ]
+    },
+    {
+      "pos": 157,
+      "id": 32036,
+      "phrase": "5",
+      "subtokens": [
+        29871,
+        29945
+      ]
+    },
+    {
+      "pos": 161,
+      "id": 32028,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 182,
+      "id": 32020,
+      "phrase": "10",
+      "subtokens": [
+        29871,
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 188,
+      "id": 32036,
+      "phrase": "5",
+      "subtokens": [
+        29871,
+        29945
+      ]
+    },
+    {
+      "pos": 192,
+      "id": 32028,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 195,
+      "id": 32016,
+      "phrase": "10",
+      "subtokens": [
+        29896,
+        29900
+      ]
+    },
+    {
+      "pos": 198,
+      "id": 32028,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 201,
+      "id": 32025,
+      "phrase": "20",
+      "subtokens": [
+        29871,
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 207,
+      "id": 32028,
+      "phrase": "4",
+      "subtokens": [
+        29871,
+        29946
+      ]
+    },
+    {
+      "pos": 210,
+      "id": 32025,
+      "phrase": "20",
+      "subtokens": [
+        29871,
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 215,
+      "id": 32025,
+      "phrase": "20",
+      "subtokens": [
+        29871,
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 218,
+      "id": 32022,
+      "phrase": "= <<",
+      "subtokens": [
+        353,
+        3532
+      ]
+    },
+    {
+      "pos": 219,
+      "id": 32018,
+      "phrase": "20",
+      "subtokens": [
+        29906,
+        29900
+      ]
+    },
+    {
+      "pos": 267,
+      "id": 32021,
+      "phrase": "3",
+      "subtokens": [
+        29871,
+        29941
+      ]
+    },
+    {
+      "pos": 281,
+      "id": 32024,
+      "phrase": "in the",
+      "subtokens": [
+        297,
+        278
+      ]
+    }
+  ],
+  "first_hypertoken_pos": 6,
+  "codebook_size": 32,
+  "output_text": "First, find the number of shots he made: 80% of 20 shots = 0.8 * 20 = <<0.8*20=16>>16 shots\nThen subtract the number of shots he made from the total number of shots he attempted to find the number of shots he missed: 20 shots - 16 shots = <<20-16=4>>4 shots\n#### 4\nA certain number of men can do a work in 10 days. If there were 5 men more, they could finish the work in 4 days. How many men were there in the first group? Let's denote the original number of men as x. The work done by x men in 10 days is equal to the work done by (x + 5) men in 4 days. We can set up the following equation based on the work done:\n\nx men * 10 days = (x + 5) men * 4 days\n10x = 4x + 20\n10x - 4x = 20\n6x = 20\nx = <<20/6=3.33333333333333>>3.33\nSince the number of men must be a whole number, we round down to the nearest whole number, which is 3. Therefore, there were $\\boxed{3}$  men in the first group.\nGiven the function $f(x)= \\begin{cases}",
+  "process_rss_gb": 8.98,
+  "truncated": true,
+  "severe_repetition_detected": true,
+  "max_trigram_repetitions": 4,
+  "response_length_base_tokens": 342,
+  "response_length_chars": 927,
+  "ground_truth": "4",
+  "extracted_answer": "4",
+  "exact_correct": true,
+  "extraction_failure": false,
+  "record_schema": "phi_generation_record_v2",
+  "evaluator_version": "phi_quality_evaluator_v2",
+  "prompt_formatter_version": "mbpp_task_signature_v2",
+  "generation_cache_key": "f91bcacaff32cb1bc67c1a26d68092e338fffbe9c04c14c631032ba38977f66e",
+  "generated_from_commit": "e6b8e4250a7a22e58360556dd08d1f1fb3a8942c"
+}
